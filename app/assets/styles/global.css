@@ -1,4 +1,10 @@
+@font-face {
+  font-family: "Krypton";
+  src: url("~/assets/fonts/monaspace-krypton-var.woff2");
+}
+
 body {
   background-color: #19120d;
   color: #f5f3f2;
+  font-family: "Krypton";
 }
