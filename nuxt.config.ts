@@ -6,6 +6,7 @@ export default defineNuxtConfig({
   app: {
     head: {
       title: "BerryMix",
+      link: [{ rel: "icon", type: "image/svg+xml", href: "/favicon.svg" }],
     },
     // TODO: Set favicon, descriptions and other fallback meta data.
   },
