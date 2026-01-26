@@ -31,6 +31,9 @@ export default {
           950: "#4A2514",
         },
       },
+      transitionTimingFunction: {
+        bounce: "cubic-bezier(0.34, 1.56, 0.64, 1)",
+      },
     },
   },
 };
