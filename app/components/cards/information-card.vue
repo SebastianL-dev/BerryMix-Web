@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import BerrymixLogo from "../common/berrymix-logo.vue";
 import MainChip from "../common/chips/main-chip.vue";
-import LinkButton from "../common/links/LinkButton.vue";
+import LinkButton from "../common/links/link-button.vue";
+import TextLink from "../common/links/text-link.vue";
 </script>
 
 <template>
@@ -56,18 +57,18 @@ import LinkButton from "../common/links/LinkButton.vue";
           </li>
         </ul>
 
-        <LinkButton to="/" variant="secondary">
-          Continue without account
-          <!-- <Icon name="material-symbols:arrow-forward-rounded" class="text-lg" /> -->
+        <LinkButton to="/" variant="secondary" class="text-base">
+          Chat without account
+          <Icon name="tabler:arrow-right" size="24" />
         </LinkButton>
       </div>
     </div>
 
     <footer
-      class="flex w-full justify-center gap-12 font-semibold text-peach-gray-800 text-xs"
+      class="flex w-full justify-center gap-6 font-semibold text-peach-gray-800 text-xs"
     >
-      <NuxtLink to="/terms">Terms of Service</NuxtLink>
-      <NuxtLink to="/policy">Privacy Policy</NuxtLink>
+      <TextLink to="/terms" variant="darkGray">Terms of Service</TextLink>
+      <TextLink to="/policy" variant="darkGray">Privacy Policy</TextLink>
     </footer>
   </article>
 </template>
